@@ -56,6 +56,3 @@ space_ram/
 - Memórias RAM (ataque dos bosses) e botão amarelo: arte do autor do jogo.
 - Skins dos bosses e das naves, placa de vídeo, processador e placa-mãe, ícone, capa e música em estilo chiptune: criados com a ajuda do **Claude (Anthropic)**.
 
-## 📄 Licença
-
-Defina a licença do seu código aqui (sugestão: MIT). Os assets da Kenney são CC0.
